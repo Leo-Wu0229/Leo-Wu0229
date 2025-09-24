@@ -1,6 +1,10 @@
-# 💫 Hi 👋, I'm Leo
+<h1>💫 Hi 👋, I'm Leo <img src="https://media.giphy.com/media/MHia4pcE4RYf49KbVC/giphy.gif" width="100"></h1>
+
 
 👋 Hi there! I'm Leo, a first-year student passionate about coding and technology. I’m currently studying BTech(ECE) at Miet. I’m excited to dive deep into the world of software development, learning new programming languages, and building projects that challenge me to grow.
+
+<h1 align ="center">
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3Q5bHp5YTFrNjd1Z3RmcWJhc3liZzJnNDJrbGx6OGNlYzdsdWRiNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EcnAlQcGnZq9y/giphy.gif" height="350"  width="800" /></h1>
 
 # 🌱 Current Focus:
 
@@ -25,6 +29,10 @@
 
 
 # 📊 GitHub Stats:
+<h3><img src="https://media.giphy.com/media/7OTuu0E79xXETNZbD1/giphy.gif" /></h3>
+
+
+
 ![](https://github-readme-stats.vercel.app/api?username=Leo-Wu0229&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Leo-Wu0229&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Leo-Wu0229&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
